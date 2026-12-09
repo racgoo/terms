@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-09T11:00:00+09:00",
-  "playtimeEvent": false,
+  "updatedAt": "2026-12-09T12:00:00+09:00",
+  "playtimeEvent": true,
   "tiers": {
-    "01M9C6X0ACA3WE0SKNM4CHT1AM": false,
-    "01M9C6X8A910BS9JR420P8NBR1": false,
-    "01M9C6XGB5M0BPR9RK5C0BDF2N": false,
-    "01M9C6XRBNQKJ943BT79YWFSCY": false
+    "01M9C6X0ACA3WE0SKNM4CHT1AM": true,
+    "01M9C6X8A910BS9JR420P8NBR1": true,
+    "01M9C6XGB5M0BPR9RK5C0BDF2N": true,
+    "01M9C6XRBNQKJ943BT79YWFSCY": true
   }
 }
